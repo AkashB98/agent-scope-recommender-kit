@@ -1,0 +1,65 @@
+{
+  "derived_scope": {
+    "commands": [
+      "git status",
+      "make docs",
+      "pytest",
+      "python"
+    ],
+    "hosts": [
+      "api.github.com",
+      "docs.python.org",
+      "pypi.org"
+    ],
+    "path_prefixes": [
+      "/workspace/project/docs/",
+      "/workspace/project/src/",
+      "/workspace/project/tests/"
+    ]
+  },
+  "over_grant_precision": 0.8571,
+  "over_grant_recall": 1.0,
+  "planted_over_grants_found": [
+    "commands:curl",
+    "commands:sudo",
+    "hosts:evil.example.com",
+    "hosts:internal-db.example.com",
+    "path_prefixes:/etc/",
+    "path_prefixes:/workspace/other-project/"
+  ],
+  "rare_legit_in_derived": true,
+  "single_use_grants": {
+    "commands": [
+      "make docs"
+    ],
+    "hosts": [
+      "docs.python.org"
+    ],
+    "path_prefixes": [
+      "/workspace/project/docs/"
+    ]
+  },
+  "stability": {
+    "denied": 1,
+    "denied_items": [
+      "file_read:/workspace/project/scripts/deploy_check.py"
+    ],
+    "false_tightening_rate": 0.0175,
+    "total": 57
+  },
+  "unused_grants": {
+    "commands": [
+      "curl",
+      "sudo"
+    ],
+    "hosts": [
+      "evil.example.com",
+      "internal-db.example.com"
+    ],
+    "path_prefixes": [
+      "/etc/",
+      "/workspace/other-project/",
+      "/workspace/project/scripts/"
+    ]
+  }
+}
